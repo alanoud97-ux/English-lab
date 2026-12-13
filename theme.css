@@ -1,0 +1,37 @@
+#theme-toggle{border-radius:999px;padding:9px 15px;white-space:nowrap;font-size:14px}
+html[data-theme=dark]{color-scheme:dark;background:#100D1B}
+html[data-theme=dark] body{background:linear-gradient(145deg,#100D1B,#21182F);color:#F3EDFF;min-height:100vh}
+html[data-theme=dark] header,html[data-theme=dark] .panel,html[data-theme=dark] article,html[data-theme=dark] dialog,html[data-theme=dark] .hero{background:#30283F;color:#F3EDFF;border-color:#554565}
+html[data-theme=dark] .hero img{content:url('study-night.webp')}
+html[data-theme=dark] a,html[data-theme=dark] .logo,html[data-theme=dark] .resource-week summary,html[data-theme=dark] #lesson h2,html[data-theme=dark] #lesson h3{color:#B9A0FF}
+html[data-theme=dark] .logo{border-color:#B9A0FF}
+html[data-theme=dark] .logo b,html[data-theme=dark] .tag{background:#42391F;color:#F5D477}
+html[data-theme=dark] button,html[data-theme=dark] .primary,html[data-theme=dark] .selected{background:#B9A0FF;color:#20152F}
+html[data-theme=dark] button:disabled{opacity:.7}
+html[data-theme=dark] .ar{color:#D9D0E8}
+html[data-theme=dark] .ring{background:conic-gradient(#B9A0FF var(--p),#473B58 0)}
+html[data-theme=dark] .ring span{background:#211B30;color:#F3EDFF}
+html[data-theme=dark] textarea,html[data-theme=dark] input,html[data-theme=dark] select{background:#211B30;color:#F3EDFF;border-color:#746486}
+html[data-theme=dark] .resource-week,html[data-theme=dark] .resource-day{border-color:#554565}
+html[data-theme=dark] #game-lab{background:#30234E!important}
+html[data-theme=dark] #game-lab a,html[data-theme=dark] .quizlink{background:#B9A0FF!important;color:#20152F!important}
+html[data-theme=dark] #lesson .reading-controls,html[data-theme=dark] .flashbox{background:#211B30}
+html[data-theme=dark] #lesson .word,html[data-theme=dark] .answer,html[data-theme=dark] #menu button,html[data-theme=dark] .export-tools .backup{background:#392C51;color:#F3EDFF;border-color:#746486}
+html[data-theme=dark] #lesson .target{color:#FFA58E}
+html[data-theme=dark] #lesson .learn-rule{background:#30234E;color:#F3EDFF}
+html[data-theme=dark] #lesson .learn-practice{background:#42391F;color:#F3EDFF}
+html[data-theme=dark] #lesson .learn-speaking,html[data-theme=dark] .flashface.revealed,html[data-theme=dark] .export-tools .excel,html[data-theme=dark] .found,html[data-theme=dark] #lesson #feedback[data-result=correct]{background:#203D34;color:#A8E9C9}
+html[data-theme=dark] #lesson .learn-quiz,html[data-theme=dark] #lesson #feedback[data-result=retry]{background:#492C29;color:#FFC1AF}
+html[data-theme=dark] .tile{background:#30234E!important;color:#F3EDFF;border:1px solid #B9A0FF66}
+html[data-theme=dark] #practice .tile:nth-child(2){background:#42391F!important}
+html[data-theme=dark] #practice .tile:nth-child(3){background:#492C29!important}
+html[data-theme=dark] #practice .tile:nth-child(1),html[data-theme=dark] #practice .tile:nth-child(5){background:#203D34!important}
+html[data-theme=dark] #roadmap .tile:nth-child(1),html[data-theme=dark] #weekbuttons button:nth-child(1){background:#30234E!important;color:#B9A0FF;border:1px solid #B9A0FF88}
+html[data-theme=dark] #roadmap .tile:nth-child(2),html[data-theme=dark] #weekbuttons button:nth-child(2){background:#492C29!important;color:#FFA58E;border:1px solid #FFA58E88}
+html[data-theme=dark] #roadmap .tile:nth-child(3),html[data-theme=dark] #weekbuttons button:nth-child(3){background:#42391F!important;color:#F5D477;border:1px solid #F5D47788}
+html[data-theme=dark] #roadmap .tile:nth-child(4),html[data-theme=dark] #weekbuttons button:nth-child(4){background:#203D34!important;color:#8EDDB6;border:1px solid #8EDDB688}
+html[data-theme=dark] #roadmap .tile:nth-child(5),html[data-theme=dark] #weekbuttons button:nth-child(5){background:#20334D!important;color:#9DC5FF;border:1px solid #9DC5FF88}
+html[data-theme=dark] #roadmap .tile:nth-child(6),html[data-theme=dark] #weekbuttons button:nth-child(6){background:#46283E!important;color:#F0A9D3;border:1px solid #F0A9D388}
+html[data-theme=dark] #roadmap .tile:nth-child(7),html[data-theme=dark] #weekbuttons button:nth-child(7){background:#193D40!important;color:#85DAD4;border:1px solid #85DAD488}
+html[data-theme=dark] #roadmap .tile:nth-child(8),html[data-theme=dark] #weekbuttons button:nth-child(8){background:#38294C!important;color:#D4B4FA;border:1px solid #D4B4FA88}
+html[data-theme=dark] .panel{box-shadow:inset 0 1px 0 #ffffff0d}html[data-theme=dark] #daygrid .tile{background:var(--week-bg,#30234E)!important;border-color:var(--week-accent,#B9A0FF)}
