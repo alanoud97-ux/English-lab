@@ -35,3 +35,14 @@ html[data-theme=dark] #roadmap .tile:nth-child(6),html[data-theme=dark] #weekbut
 html[data-theme=dark] #roadmap .tile:nth-child(7),html[data-theme=dark] #weekbuttons button:nth-child(7){background:#193D40!important;color:#85DAD4;border:1px solid #85DAD488}
 html[data-theme=dark] #roadmap .tile:nth-child(8),html[data-theme=dark] #weekbuttons button:nth-child(8){background:#38294C!important;color:#D4B4FA;border:1px solid #D4B4FA88}
 html[data-theme=dark] .panel{box-shadow:inset 0 1px 0 #ffffff0d}html[data-theme=dark] #daygrid .tile{background:var(--week-bg,#30234E)!important;border-color:var(--week-accent,#B9A0FF)}
+html[data-theme=dark] #menu.cards button:nth-child(1){background:#30234E!important;color:#F3EDFF;border:1px solid #B9A0FF88}html[data-theme=dark] #menu.cards button:nth-child(1) small{color:#B9A0FF}
+html[data-theme=dark] #menu.cards button:nth-child(2){background:#492C29!important;color:#F3EDFF;border:1px solid #FFA58E88}html[data-theme=dark] #menu.cards button:nth-child(2) small{color:#FFA58E}
+html[data-theme=dark] #menu.cards button:nth-child(3){background:#203D34!important;color:#F3EDFF;border:1px solid #8EDDB688}html[data-theme=dark] #menu.cards button:nth-child(3) small{color:#8EDDB6}
+html[data-theme=dark] #menu.cards button:nth-child(4){background:#42391F!important;color:#F3EDFF;border:1px solid #F5D47788}html[data-theme=dark] #menu.cards button:nth-child(4) small{color:#F5D477}
+html[data-theme=dark] #menu.cards button:nth-child(5){background:#20334D!important;color:#F3EDFF;border:1px solid #9DC5FF88}html[data-theme=dark] #menu.cards button:nth-child(5) small{color:#9DC5FF}
+html[data-theme=dark] #menu.cards button:nth-child(6){background:#46283E!important;color:#F3EDFF;border:1px solid #F0A9D388}html[data-theme=dark] #menu.cards button:nth-child(6) small{color:#F0A9D3}
+html[data-theme=dark] #menu.cards button:nth-child(7){background:#303D25!important;color:#F3EDFF;border:1px solid #C0DF9C88}html[data-theme=dark] #menu.cards button:nth-child(7) small{color:#C0DF9C}
+html[data-theme=dark] #menu.cards button:nth-child(8){background:#193D40!important;color:#F3EDFF;border:1px solid #85DAD488}html[data-theme=dark] #menu.cards button:nth-child(8) small{color:#85DAD4}
+html[data-theme=dark] #menu.cards button:nth-child(9){background:#38294C!important;color:#F3EDFF;border:1px solid #D4B4FA88}html[data-theme=dark] #menu.cards button:nth-child(9) small{color:#D4B4FA}
+html[data-theme=dark] #menu.cards button:nth-child(10){background:#493029!important;color:#F3EDFF;border:1px solid #FFC1A488}html[data-theme=dark] #menu.cards button:nth-child(10) small{color:#FFC1A4}
+html[data-theme=dark] #game .selected{background:#B9A0FF;color:#20152F}html[data-theme=dark] #game .found{background:#203D34;color:#A8E9C9}html[data-theme=dark] #game input{color:#F3EDFF} #report-theme{padding:9px;border-radius:10px;width:100%;font:inherit}
