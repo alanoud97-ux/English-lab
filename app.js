@@ -16,9 +16,9 @@ L.push(...[
     "Introduction to Word Stress",
     "مقدمة في نبر الكلمات",
     "A stressed syllable is more prominent than the other syllables. It is usually longer, louder or clearer. Unstressed syllables are often shorter and weaker. Notice the first syllable in table and company, and the second in about, banana and important. The highlighted letters show the main stress.",
-    "المقطع المنبور هو المقطع الأبرز في الكلمة، وغالبًا يكون أطول أو أوضح أو أعلى صوتًا. أما المقاطع غير المنبورة فتكون أقصر وأضعف غالبًا. لاحظ المقطع الأول في table و company، والمقطع الثاني في about و banana و important. يشير التظليل إلى المقطع المنبور.",
+    "المقطع الصوتي الأقوى هو المقطع الأبرز في الكلمة، وغالبًا يكون أطول أو أوضح أو أعلى صوتًا. أما المقاطع الصوتية الأقل بروزًا فتكون أقصر وأضعف غالبًا. لاحظ المقطع الأول في table و company، والمقطع الثاني في about و banana و important. يشير التظليل إلى المقطع الصوتي الأقوى.",
     "table,about,banana,company,important",
-    "Clap once on the stressed syllable. Listen to each word, repeat it twice, then say it without looking at the highlighted stress. Use the 30 minutes for 5 minutes of review, 10 minutes of learning, 10 minutes of practice and 5 minutes of recording and checking.<br><span lang=\"ar\" dir=\"rtl\">صفّق عند المقطع المنبور. استمع إلى كل كلمة وكررها مرتين، ثم انطقها دون النظر إلى التظليل. خصص ٥ دقائق للمراجعة، و١٠ للتعلم، و١٠ للتدريب، و٥ للتسجيل والتحقق.</span>",
+    "Listen to each word. Repeat it slowly twice, making the stressed syllable slightly longer and clearer. Then say it at a natural speed without looking at the highlighted stress. Use the 30 minutes for 5 minutes of review, 10 minutes of learning, 10 minutes of practice and 5 minutes of recording and checking.<br><span lang=\"ar\" dir=\"rtl\">استمع إلى كل كلمة. كررها ببطء مرتين، مع إطالة المقطع الصوتي الأقوى قليلًا وإبرازه بوضوح. ثم انطق الكلمة بسرعة طبيعية دون النظر إلى التظليل. خصص ٥ دقائق للمراجعة، و١٠ للتعلم، و١٠ للتدريب، و٥ للتسجيل والتحقق.</span>",
     "Describe your favourite book for 60 seconds. Try using at least three target words.<br><span lang=\"ar\" dir=\"rtl\">تحدث عن كتابك المفضل لمدة ٦٠ ثانية، وحاول استخدام ثلاث كلمات من الدرس على الأقل.</span>",
     "Which word is stressed on the second syllable?<br><span lang=\"ar\" dir=\"rtl\">أي كلمة يقع النبر فيها على المقطع الثاني؟</span>",
     [
@@ -34,8 +34,8 @@ L.push(...[
     "Many two-syllable nouns and adjectives have first-syllable stress (a record, a present, happy). Many two-syllable verbs have second-syllable stress (to record, to present, decide). These are common patterns, not universal rules. Context helps you choose the right stress.",
     "يقع النبر غالبًا على المقطع الأول في الأسماء والصفات ذات المقطعين، وعلى المقطع الثاني في كثير من الأفعال ذات المقطعين. هذه أنماط شائعة وليست قواعد مطلقة. يساعدك السياق على اختيار النبر الصحيح.",
     "a record,to record,a present,to present,happy,decide",
-    "Read: “I will record a record.” Compare the verb and noun. Then practise “I will present a present.” Tap on the stressed syllable each time.<br><span lang=\"ar\" dir=\"rtl\">اقرأ الجملتين وقارن بين نطق الاسم والفعل. انقر عند المقطع المنبور في كل مرة.</span>",
-    "Describe a present you would like to give someone. Explain why you chose it.<br><span lang=\"ar\" dir=\"rtl\">صف هدية ترغب في تقديمها لشخص ما، واشرح سبب اختيارك لها.</span>",
+    "Read: “I will record a record.” Compare the verb and noun. Then practise “I will present a present.” Tap on the stressed syllable each time.<br><span lang=\"ar\" dir=\"rtl\">اقرأ الجملتين وقارن بين نطق الاسم والفعل. انقر عند المقطع الصوتي الأقوى في كل مرة.</span>",
+    "Imagine you are preparing a presentation for work or school. What would you present, and how would you keep a record of your progress?<br><span lang=\"ar\" dir=\"rtl\">تخيل أنك تستعد لتقديم عرض في العمل أو الدراسة. ماذا ستعرض، وكيف ستحتفظ بسجل لتقدمك؟</span>",
     "Which has first-syllable stress?<br><span lang=\"ar\" dir=\"rtl\">أي مثال يقع النبر فيه على المقطع الأول؟</span>",
     [
       "To record",
@@ -48,9 +48,9 @@ L.push(...[
     "Multisyllabic Words",
     "الكلمات متعددة المقاطع",
     "Longer words have a main stressed syllable: development (second), opportunity (third) and information (third). Stress can move when the word form changes: photograph (first), photography (second), photographic (third).",
-    "للكلمات الطويلة مقطع منبور رئيسي، مثل development (المقطع الثاني)، و opportunity و information (المقطع الثالث). قد ينتقل النبر عند تغير صيغة الكلمة، مثل photograph و photography و photographic.",
+    "للكلمات الطويلة مقطع صوتي أقوى من غيره، مثل development (المقطع الثاني)، و opportunity و information (المقطع الثالث). قد ينتقل النبر عند تغير صيغة الكلمة، مثل photograph و photography و photographic.",
     "development,opportunity,information,photograph,photography,photographic",
-    "Tap the stressed syllable. Read the three related words photograph, photography and photographic; record each word twice and compare.<br><span lang=\"ar\" dir=\"rtl\">انقر عند المقطع المنبور. اقرأ الكلمات الثلاث المترابطة، وسجل كل كلمة مرتين وقارن بينها.</span>",
+    "Tap the stressed syllable. Read the three related words photograph, photography and photographic; record each word twice and compare.<br><span lang=\"ar\" dir=\"rtl\">انقر عند المقطع الصوتي الأقوى. اقرأ الكلمات الثلاث المترابطة، وسجل كل كلمة مرتين وقارن بينها.</span>",
     "Describe a professional development opportunity that interests you.<br><span lang=\"ar\" dir=\"rtl\">تحدث عن فرصة للتطوير المهني تثير اهتمامك.</span>",
     "Which word is stressed on the first syllable?<br><span lang=\"ar\" dir=\"rtl\">أي كلمة يقع النبر فيها على المقطع الأول؟</span>",
     [
@@ -62,11 +62,11 @@ L.push(...[
   ],
   [
     "Word Stress & Suffixes",
-    "نبر الكلمات واللواحق",
+    "النبر ونهايات الكلمات",
     "Words ending in -tion or -ic often have stress on the preceding syllable: education, economic and realistic. Words ending in -ee or -eer often stress the suffix, as in employee and engineer. These patterns have exceptions; employee can also have another stress pattern depending on the speaker.",
-    "غالبًا يقع النبر على المقطع السابق للّاحقتين -tion و -ic، مثل education و economic و realistic، وعلى اللاحقتين -ee و -eer نفسيهما في كثير من الكلمات، مثل employee و engineer. توجد استثناءات وقد يختلف نبر employee بحسب المتحدث.",
+    "غالبًا يقع النبر على المقطع الذي يسبق نهايات الكلمات مثل -tion و -ic، كما في education و economic و realistic. أما في الكلمات التي تنتهي بـ -ee و -eer، فغالبًا تكون النهاية نفسها هي المقطع الصوتي الأقوى، كما في employee و engineer. توجد استثناءات، وقد يختلف نبر employee بحسب المتحدث.",
     "education,economic,employee,engineer,realistic,information",
-    "Mark the stressed syllable in education, economic and employee. Listen, then check whether your stress matches the model.<br><span lang=\"ar\" dir=\"rtl\">حدد المقطع المنبور في الكلمات الثلاث، ثم استمع وتحقق من مطابقة نطقك للنموذج.</span>",
+    "Mark the stressed syllable in education, economic and employee. Listen, then check whether your stress matches the model.<br><span lang=\"ar\" dir=\"rtl\">حدد المقطع الصوتي الأقوى في الكلمات الثلاث، ثم استمع وتحقق من مطابقة نطقك للنموذج.</span>",
     "Explain your career goals for 60 seconds.<br><span lang=\"ar\" dir=\"rtl\">اشرح أهدافك المهنية لمدة ٦٠ ثانية.</span>",
     "Where is the main stress in engineer?<br><span lang=\"ar\" dir=\"rtl\">أين يقع النبر الرئيسي في كلمة engineer؟</span>",
     [
@@ -112,9 +112,9 @@ L.push(...[
     "Weekly Review",
     "المراجعة الأسبوعية",
     "Review the stress patterns in short and long words, noun–verb pairs, suffixes and compound nouns. Then revise the CH sound in mutual, the SH sound in special and nation, and the voiced sound in vision. Say the words in context before recording yourself.",
-    "راجع أنماط النبر في الكلمات القصيرة والطويلة، والأسماء والأفعال المتشابهة، واللواحق والأسماء المركبة. ثم راجع الأصوات في mutual و special و nation و vision. انطق الكلمات في سياق قبل تسجيل صوتك.",
+    "راجع أنماط النبر في الكلمات القصيرة والطويلة، والأسماء والأفعال المتشابهة، ونهايات الكلمات والأسماء المركبة. ثم راجع الأصوات في mutual و special و nation و vision. انطق الكلمات في سياق قبل تسجيل صوتك.",
     "table,about,banana,company,important,decide,a record,to record,a present,to present,an export,to export,education,economic,employee,engineer,realistic,information,bookshelf,bedroom,desk lamp,laptop,notebook,mutual,actual,unfortunate,special,nation,vision",
-    "5 min: recall the rules without notes. 10 min: review and compare all five groups. 10 min: self-test and tap the stressed syllables. 5 min: record yourself and check special and vision again. Write down three words to review later.<br><span lang=\"ar\" dir=\"rtl\">٥ دقائق لاسترجاع القواعد دون ملاحظات، و١٠ لمراجعة المجموعات الخمس، و١٠ للاختبار الذاتي وتحديد المقاطع المنبورة، و٥ للتسجيل والتحقق من special و vision مرة أخرى. دوّن ثلاث كلمات للمراجعة لاحقًا.</span>",
+    "5 min: recall the rules without notes. 10 min: review and compare all five groups. 10 min: self-test and tap the stressed syllables. 5 min: record yourself and check special and vision again. Write down three words to review later.<br><span lang=\"ar\" dir=\"rtl\">٥ دقائق لاسترجاع القواعد دون ملاحظات، و١٠ لمراجعة المجموعات الخمس، و١٠ للاختبار الذاتي وتحديد المقاطع الصوتية الأقوى، و٥ للتسجيل والتحقق من special و vision مرة أخرى. دوّن ثلاث كلمات للمراجعة لاحقًا.</span>",
     "Speak for two minutes about your learning progress using at least six words from this week.<br><span lang=\"ar\" dir=\"rtl\">تحدث لمدة دقيقتين عن تقدمك في التعلم مستخدمًا ست كلمات على الأقل من هذا الأسبوع.</span>",
     "Which pair has different sound patterns: SH and the voiced sound in vision?<br><span lang=\"ar\" dir=\"rtl\">أي زوج يجمع بين صوت SH والصوت المجهور في vision؟</span>",
     [
@@ -147,7 +147,7 @@ function celebrate(w=selectedWeek){if(w<0||w>3||weekDone(w)!==7)return;const d=$
 const motivations=[['Your future self will thank you.','#E4DBFA','#5945A5'],['Speak with courage, not perfection.','#FAD8C9','#974C37'],['Dream big. Start small.','#F9E8A0','#80621D'],['A little better every day.','#C7E5D6','#32664F'],['Fluency is a journey, not a race.','#C9C4F4','#473783'],['Another lesson. Another little victory.','#EAC3CF','#913D5A'],['Look how far you have come!','#B9E5CC','#285D47']];
 motivations.push(['Step by step, day by day.','#284D85','#FFFFFF'],['New words. New possibilities.','#D8E8F8','#345E8A'],['Confidence comes with practice.','#F1D3E3','#8C4569'],['Your pace. Your progress.','#D7E6C3','#4E6634'],["Today's effort. Tomorrow's confidence.",'#C8E7DF','#285F58'],['Challenge yourself. Surprise yourself.','#DCD6FF','#5945C5'],['Be proud of your progress.','#FFF0AD','#79601E']);
 motivations.push(...[["Every quiet letter is a new discovery.", "#FFF0AD", "#79601E"], ["Practice makes progress.", "#FFF0AD", "#79601E"], ["Little steps build confidence.", "#FFF0AD", "#79601E"], ["Keep showing up for yourself.", "#FFF0AD", "#79601E"], ["Every word is a win.", "#FFF0AD", "#79601E"], ["You are closer than yesterday.", "#FFF0AD", "#79601E"], ["Seven days. One more victory.", "#FFF0AD", "#79601E"]]);
-motivations.push(...[["Every word is a step forward.", "#C5E5D4", "#245B43", "كل كلمة خطوة إلى الأمام."], ["Small practice. Big confidence.", "#C5E5D4", "#245B43", "تدريب بسيط، وثقة أكبر."], ["Keep going. Your voice matters.", "#C5E5D4", "#245B43", "واصل التقدم، فصوتك مهم."], ["Progress grows with every effort.", "#C5E5D4", "#245B43", "ينمو تقدمك مع كل جهد تبذله."], ["One more lesson, one more win.", "#C5E5D4", "#245B43", "درس آخر، وإنجاز جديد."], ["You are finding your rhythm.", "#C5E5D4", "#245B43", "أنت تكتشف إيقاعك الخاص."], ["Four weeks down. Keep rocking!", "#C5E5D4", "#245B43", "أكملت أربعة أسابيع، واصل التألق!"]]);
+motivations.push(...[["Every word is a step forward.", "#C5E5D4", "#245B43"], ["Small practice. Big confidence.", "#C5E5D4", "#245B43"], ["Keep going. Your voice matters.", "#C5E5D4", "#245B43"], ["Progress grows with every effort.", "#C5E5D4", "#245B43"], ["One more lesson, one more win.", "#C5E5D4", "#245B43"], ["You are finding your rhythm.", "#C5E5D4", "#245B43"], ["Four weeks down. Keep rocking!", "#C5E5D4", "#245B43"]]);
 function showMotivation(i){const [quote,bg,fg,translation]=motivations[i];const d=$('motivation');const c=$('motivation-card');c.style.background=bg;c.style.color=fg;$('motivation-quote').textContent=quote;let tr=$('motivation-translation');if(!tr){tr=document.createElement('p');tr.id='motivation-translation';tr.lang='ar';tr.dir='rtl';tr.style.margin='4px 0';tr.style.fontSize='16px';$('motivation-quote').after(tr)}tr.hidden=!translation;tr.textContent=translation||'';$('motivation-day').textContent='WEEK 0'+(Math.floor(i/7)+1)+' · DAY 0'+(i%7+1)+' COMPLETED';d.showModal()}
 
 const week4Stress={"table": "ta", "about": "bout", "banana": "na", "company": "com", "important": "por", "a record": "re", "to record": "cord", "a present": "pre", "to present": "sent", "happy": "hap", "decide": "cide", "development": "vel", "opportunity": "tu", "information": "ma", "photograph": "pho", "photography": "to", "photographic": "graph", "education": "ca", "economic": "nom", "employee": "ee", "engineer": "neer", "realistic": "lis", "bookshelf": "book", "bedroom": "bed", "desk lamp": "desk", "laptop": "lap", "notebook": "note", "an export": "ex", "to export": "port"};
